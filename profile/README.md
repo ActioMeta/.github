@@ -19,10 +19,10 @@ Herramientas que compartimos con la comunidad.
 
 | Área | Tecnologías Preferidas |
 | :--- | :--- |
-| **Backend** | Python (FastAPI/Flask/Django), Node.js, Golang |
-| **Frontend** | Preact, TailwindCSS, TypeScript |
+| **Backend** | Python (FastAPI/Flask/Django), Node.js, Golang, .NET, Kotlin |
+| **Frontend** | Preact, TailwindCSS, TypeScript, Vue,  |
 | **AI / Data** | Ollama, LangChain, PostgreSQL (pgvector), Redis, MongoDB |
 | **Infra** | Docker Compose, GitHub Actions, Terraform |
 
 ---
-*ActioMeta 2025*
+*ActioMeta 2026*
